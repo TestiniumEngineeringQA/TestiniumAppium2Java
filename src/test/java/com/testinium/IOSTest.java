@@ -19,16 +19,16 @@ public class IOSTest extends BaseTest {
         fingerSwipe(driver, 100, 800, 100, 600, 1000);
         Thread.sleep(2000);
 
-        WebElement dashboardButton = driver.findElement(AppiumBy.xpath("//XCUIElementTypeApplication[@name=\"Gratis\"]/XCUIElementTypeWindow/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther"));
+        WebElement dashboardButton = driver.findElement(AppiumBy.xpath("//XCUIElementTypeOther[@name=\"test.tutorial.skip\"]"));
         dashboardButton.click();
 
-        //WebElement markalar = driver.findElement(AppiumBy.xpath("//XCUIElementTypeButton[contains(@name, \"Markalarrr\")]"));
-        //markalar.click();
+        WebElement markalar = driver.findElement(AppiumBy.xpath("//XCUIElementTypeOther[@name=\"test.authorization.submit\"]"));
+        markalar.click();
 
         //fingerSwipe(driver, 100, 800, 100, 400, 1000);
 
-        //WebElement kampanyalar = driver.findElement(AppiumBy.xpath("//XCUIElementTypeButton[contains(@name, \"Kampanyalarrr\")]"));
-        //kampanyalar.click();
+        WebElement kampanyalar = driver.findElement(AppiumBy.xpath("//XCUIElementTypeOther[@name=\"test.authorization.forgotPassword\"]"));
+        kampanyalar.click();
     }
 
     public void basicIosFailTest() throws InterruptedException {
